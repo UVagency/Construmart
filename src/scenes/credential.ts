@@ -31,6 +31,7 @@ export function renderCredential(root: HTMLElement, cb: CredentialCallbacks) {
         </div>
         <h1 class="facade-title">¡Aún queda mucho<br>por descubrir!</h1>
         <p class="facade-sub">Vive la experiencia completa este<br>20 de enero en la gran reinauguración de Construmart Chicureo</p>
+
       </div>
       <div class="facade-actions">
         <button id="credential-back" class="facade-cta" type="button">Volver al inicio</button>
