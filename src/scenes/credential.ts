@@ -30,7 +30,8 @@ export function renderCredential(root: HTMLElement, cb: CredentialCallbacks) {
           <span class="cm-badge-label">Pasillos</span>
         </div>
         <h1 class="facade-title">¡Aún queda mucho<br>por descubrir!</h1>
-        <p class="facade-sub">Vive la experiencia completa este 23 de diciembre en la gran reinauguración de Construmart Chicureo.</p>
+        <p class="facade-sub">Vive la experiencia completa este<br>20 de enero en la gran reinauguración de Construmart Chicureo</p>
+
       </div>
       <div class="facade-actions">
         <button id="credential-back" class="facade-cta" type="button">Volver al inicio</button>

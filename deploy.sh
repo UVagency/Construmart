@@ -3,7 +3,7 @@
 # Servido por Caddy desde /var/www/construmart (ver /etc/caddy/Caddyfile).
 set -euo pipefail
 
-REPO_DIR="/home/ubuntu/Construmart"
+REPO_DIR="/home/ubuntu/sites/construmart"
 SERVE_DIR="/var/www/construmart"
 BRANCH="main"
 
